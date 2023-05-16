@@ -1,4 +1,4 @@
-# Getting stated on the project
+# Getting started on the project
 
 
 ## Build Source Code
